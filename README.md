@@ -18,13 +18,13 @@ Right now I'm looking for my first internship in **SOC**, **Pentest** or **Netwo
 ## Projects
 
 <p>
-  <a href="https://github.com/lvkio7/requiem"><img src="assets/card-requiem.svg" alt="requiem — recon framework" width="49%"></a>
+  <a href="https://github.com/lvkio7/requiem"><img src="assets/card-requiem.svg" alt="requ1em — recon framework" width="49%"></a>
   <a href="https://github.com/lvkio7/lockout"><img src="assets/card-lockout.svg" alt="lockout — SSH brute-force detector" width="49%"></a>
 </p>
 
 | Project | Side | What it demonstrates |
 |---|---|---|
-| [**requiem**](https://github.com/lvkio7/requiem) | 🔴 Red | Modular recon framework: port scanning, DNS/WHOIS, SSL inspection, subdomain discovery, hashing and file entropy. |
+| [**requ1em**](https://github.com/lvkio7/requiem) | 🔴 Red | Modular recon framework: port scanning, DNS/WHOIS, SSL inspection, subdomain discovery, hashing and file entropy. |
 | [**lockout**](https://github.com/lvkio7/lockout) | 🔵 Blue | Reads `auth.log`, ranks attacking IPs by risk, flags logins that succeeded after many failures and exports a blocklist. |
 
 ## Toolbox
@@ -49,7 +49,7 @@ Right now I'm looking for my first internship in **SOC**, **Pentest** or **Netwo
 
 Sou estudante de Cybersecurity na FIAP e crio ferramentas em Python para os dois lados da segurança: **reconhecimento** (Red Team) e **detecção** (Blue Team).
 
-- **requiem** — framework de recon no terminal, com 12 módulos.
+- **requ1em** — framework de recon no terminal, com 12 módulos.
 - **lockout** — detecta ataques de força bruta em logs SSH e avisa quando um atacante conseguiu entrar.
 
 Estou buscando meu primeiro estágio em **SOC**, **Pentest** ou **Infraestrutura de Redes**.
