@@ -29,13 +29,9 @@ Right now I'm looking for my first internship in **SOC**, **Pentest** or **Netwo
 
 ## Toolbox
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,linux,kali,bash,powershell,windows,git,github,regex&perline=9" alt="Python, Linux, Kali Linux, Bash, PowerShell, Windows, Git, GitHub, Regex"></a>
 
-`recon` · `log analysis` · `regex` · `networking` · `CTFs`
+`Recon` · `Log analysis` · `Brute-force detection` · `Networking` · `CTFs` · `CLI tools`
 
 ## Currently
 
