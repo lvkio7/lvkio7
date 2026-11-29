@@ -14,6 +14,7 @@ Right now I'm looking for my first internship in **SOC**, **Pentest** or **Netwo
 - **Recon tooling** — DNS, ports, TLS and subdomain enumeration wrapped in one terminal menu.
 - **Detection & log analysis** — parsing Linux auth logs to spot brute force and successful intrusions.
 - **Email threat analysis** — taking phishing emails apart: SPF/DKIM/DMARC, spoofed senders, hidden links and malicious attachments.
+- **Active Directory offense** — mapping a domain's attack paths over LDAP: Kerberoasting, AS-REP roasting, delegation and privileged accounts.
 - **Terminal-first tools** — pure Python, zero external dependencies, runs anywhere Python runs.
 
 ## Projects
@@ -22,6 +23,7 @@ Right now I'm looking for my first internship in **SOC**, **Pentest** or **Netwo
   <a href="https://github.com/lvkio7/requiem"><img src="assets/card-requiem.svg" alt="requ1em — recon framework" width="49%"></a>
   <a href="https://github.com/lvkio7/lockout"><img src="assets/card-lockout.svg" alt="lockout — SSH brute-force detector" width="49%"></a>
   <a href="https://github.com/lvkio7/nullbait"><img src="assets/card-nullbait.svg" alt="nullbait — phishing email analyzer" width="49%"></a>
+  <a href="https://github.com/lvkio7/svchost"><img src="assets/card-svchost.svg" alt="svchost — Active Directory attack-surface mapper" width="49%"></a>
 </p>
 
 | Project | Side | What it demonstrates |
@@ -29,18 +31,19 @@ Right now I'm looking for my first internship in **SOC**, **Pentest** or **Netwo
 | [**requ1em**](https://github.com/lvkio7/requiem) | 🔴 Red | Modular recon framework: port scanning, DNS/WHOIS, SSL inspection, subdomain discovery, hashing and file entropy. |
 | [**lockout**](https://github.com/lvkio7/lockout) | 🔵 Blue | Reads `auth.log`, ranks attacking IPs by risk, flags logins that succeeded after many failures and exports a blocklist. |
 | [**nullbait**](https://github.com/lvkio7/nullbait) | 🔵 Blue | Analyzes `.eml` files: SPF/DKIM/DMARC, lookalike domains, links that lie about their destination and disguised attachments, then gives a 0–100 risk score. |
+| [**svchost**](https://github.com/lvkio7/svchost) | 🔴 Red | Enumerates Active Directory over LDAP: Kerberoastable and AS-REP accounts, unconstrained delegation, credentials left in object fields and privileged-group members, ranked by severity. |
 
 Every tool installs as a real command with one line:
 
 ```bash
-pipx install git+https://github.com/lvkio7/nullbait.git   # or requiem / lockout
+pipx install git+https://github.com/lvkio7/svchost.git   # or requiem / lockout / nullbait
 ```
 
 ## Toolbox
 
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,linux,kali,bash,powershell,windows,git,github,regex&perline=9" alt="Python, Linux, Kali Linux, Bash, PowerShell, Windows, Git, GitHub, Regex"></a>
 
-`Recon` · `Log analysis` · `Brute-force detection` · `Phishing analysis` · `Networking` · `CTFs` · `CLI tools`
+`Recon` · `Log analysis` · `Brute-force detection` · `Phishing analysis` · `Active Directory` · `Networking` · `CTFs` · `CLI tools`
 
 ## Currently
 
@@ -57,6 +60,7 @@ Sou estudante de Cybersecurity na FIAP e crio ferramentas em Python para os dois
 - **requ1em** — framework de recon no terminal, com 12 módulos.
 - **lockout** — detecta ataques de força bruta em logs SSH e avisa quando um atacante conseguiu entrar.
 - **nullbait** — analisa e-mails suspeitos (SPF/DKIM/DMARC, links falsos, anexos disfarçados) e dá uma nota de risco de 0 a 100.
+- **svchost** — mapeia a superfície de ataque de um Active Directory via LDAP (Kerberoasting, AS-REP, delegação, contas privilegiadas), classificado por severidade.
 
 Estou buscando meu primeiro estágio em **SOC**, **Pentest** ou **Infraestrutura de Redes**.
 
