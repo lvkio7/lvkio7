@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="310" viewBox="0 0 580 310">
+<style>.mono{font-family:'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace}.sans{font-family:'Segoe UI','Inter',Helvetica,Arial,sans-serif}</style>
+<clipPath id="c"><rect width="580" height="310" rx="14"/></clipPath><g clip-path="url(#c)"><rect width="580" height="310" fill="#0d1117"/>
+<rect x="0.5" y="0.5" width="579" height="309" rx="14" fill="none" stroke="#30363d"/>
+<rect x="0" y="0" width="580" height="4" fill="#ff5a64"/></g>
+<circle cx="38" cy="42" r="5" fill="#ff5a64"/>
+<text x="52" y="47" class="mono" font-size="13" font-weight="700" letter-spacing="2" fill="#ff8a92">AD ATTACK MAP</text>
+<text x="548" y="47" text-anchor="end" class="mono" font-size="13" fill="#6e7681">Python · 0 deps</text>
+<text x="30" y="98" class="sans" font-size="36" font-weight="800" fill="#f0f6fc" letter-spacing="-0.6">svchost</text>
+<text x="32" y="130" class="sans" font-size="17" fill="#8b949e">Active Directory attack-surface mapper over LDAP</text>
+<line x1="32" y1="158" x2="548" y2="158" stroke="#21262d"/>
+<text xml:space="preserve" x="32" y="188" class="mono" font-size="14" fill="#8b949e"><tspan fill="#ff8a92">[!]</tspan> Kerberoasting    <tspan fill="#ff8a92">[!]</tspan> AS-REP roasting</text><text xml:space="preserve" x="32" y="212" class="mono" font-size="14" fill="#8b949e"><tspan fill="#ff8a92">[!]</tspan> Delegation       <tspan fill="#ff8a92">[!]</tspan> Priv. accounts</text><text xml:space="preserve" x="32" y="236" class="mono" font-size="14" fill="#8b949e"><tspan fill="#ff8a92">[!]</tspan> Creds in descr.  <tspan fill="#ff8a92">[!]</tspan> Severity ranking</text>
+<rect x="32" y="262" width="58" height="26" rx="13" fill="#161b22" stroke="#30363d"/><text x="61" y="279" text-anchor="middle" class="mono" font-size="12.5" fill="#c9d1d9">ldap</text><rect x="98" y="262" width="58" height="26" rx="13" fill="#161b22" stroke="#30363d"/><text x="127" y="279" text-anchor="middle" class="mono" font-size="12.5" fill="#c9d1d9">ntlm</text><rect x="164" y="262" width="96" height="26" rx="13" fill="#161b22" stroke="#30363d"/><text x="212" y="279" text-anchor="middle" class="mono" font-size="12.5" fill="#c9d1d9">kerberos</text><rect x="268" y="262" width="46" height="26" rx="13" fill="#161b22" stroke="#30363d"/><text x="291" y="279" text-anchor="middle" class="mono" font-size="12.5" fill="#c9d1d9">ad</text>
+</svg>
