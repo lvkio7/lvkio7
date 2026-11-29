@@ -33,6 +33,6 @@
     <rect x="860" y="164" width="290" height="56" rx="10" fill="#5ad7ff" fill-opacity="0.08" stroke="#5ad7ff" stroke-opacity="0.45"/>
     <circle cx="884" cy="192" r="5" fill="#5ad7ff"/>
     <text x="900" y="188" fill="#8fe4ff" font-weight="700">BLUE TEAM</text>
-    <text x="900" y="208" fill="#8b949e">detection · log analysis</text>
+    <text x="900" y="208" fill="#8b949e">detection · logs · phishing</text>
   </g>
 </svg>
