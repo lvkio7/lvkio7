@@ -39,6 +39,12 @@ Every tool installs as a real command with one line:
 pipx install git+https://github.com/lvkio7/svchost.git   # or requiem / lockout / nullbait
 ```
 
+## Product I founded
+
+<a href="https://github.com/lvkio7/hovr-app"><img src="assets/card-hovr.svg" alt="hovr — voice and chat app (closed source)" width="49%"></a>
+
+**[Hovr](https://github.com/lvkio7/hovr-app)** is a voice and chat app for friends who play together. I designed and built it end to end (server, desktop and mobile apps) and I run it in production, with security baked in: anti-phishing link validation, verified staff accounts, rate limiting and automated tests on every release. It's closed source, so the repo is a showcase.
+
 ## Toolbox
 
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,linux,kali,bash,powershell,windows,git,github,regex&perline=9" alt="Python, Linux, Kali Linux, Bash, PowerShell, Windows, Git, GitHub, Regex"></a>
@@ -61,6 +67,7 @@ Sou estudante de Cybersecurity na FIAP e crio ferramentas em Python para os dois
 - **lockout** — detecta ataques de força bruta em logs SSH e avisa quando um atacante conseguiu entrar.
 - **nullbait** — analisa e-mails suspeitos (SPF/DKIM/DMARC, links falsos, anexos disfarçados) e dá uma nota de risco de 0 a 100.
 - **svchost** — mapeia a superfície de ataque de um Active Directory via LDAP (Kerberoasting, AS-REP, delegação, contas privilegiadas), classificado por severidade.
+- **Hovr** — app de voz e chat para amigos que jogam juntos, que eu criei e mantenho no ar (código fechado, o repositório é uma vitrine).
 
 Estou buscando meu primeiro estágio em **SOC**, **Pentest** ou **Infraestrutura de Redes**.
 
